@@ -51,10 +51,5 @@ Users can sign in with **Email/Password** or **Google**, then create, edit, dele
 
 ## 📸 Screenshots
 
-> Add screenshots here (optional)
-
-Example:
-
-```md
 ![Login Page](./ss/Login.png)
 ![Home Page](./ss/Home.png)
