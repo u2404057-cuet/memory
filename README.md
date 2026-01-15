@@ -1,16 +1,60 @@
-# React + Vite
+# Project Memory 🌓
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, minimalistic night-themed web app to save your memories — built with **React + Firebase**.
 
-Currently, two official plugins are available:
+Users can sign in with **Email/Password** or **Google**, then create, edit, delete, and search memories. All memories are stored securely in **Firebase Firestore** and persist across sessions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔐 Authentication
+  - Email & Password login
+  - Google Sign-In
+  - Logout support
 
-## Expanding the ESLint configuration
+- 🧠 Memories System
+  - Create memory (title + description)
+  - Display memory cards with flex-wrap layout
+  - Edit memory
+  - Delete memory
+  - Search memories instantly
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ☁️ Firebase Integration
+  - Firestore realtime sync
+  - Data stored per-user (private memories)
+  - Persistent storage across logins
+
+- 💫 UI / UX
+  - Modern minimal UI (night theme)
+  - Smooth animations (Framer Motion)
+  - Responsive layout (mobile + desktop)
+
+---
+
+## 🛠 Tech Stack
+
+- **React (Vite)**
+- **Tailwind CSS**
+- **Firebase Authentication**
+- **Firebase Firestore**
+- **Firebase Hosting**
+- **Framer Motion**
+
+---
+
+## 🚀 Live Demo
+
+🔗 Live Website: https://project-memory-bb332.web.app
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots here (optional)
+
+Example:
+
+```md
+![Login Page](./screenshots/login.png)
+![Home Page](./screenshots/home.png)
