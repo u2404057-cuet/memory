@@ -56,5 +56,5 @@ Users can sign in with **Email/Password** or **Google**, then create, edit, dele
 Example:
 
 ```md
-![Login Page](./screenshots/login.png)
-![Home Page](./screenshots/home.png)
+![Login Page](./ss/Login.png)
+![Home Page](./ss/Home.png)
